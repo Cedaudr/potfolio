@@ -29,5 +29,3 @@ Currently building NGO BAHO at IDATECH / as a freelancer / open-source contribut
 - Portfolio Website: [your-live-portfolio.com]
 
 ---
-
-Made with ❤️ using [tech stack]
